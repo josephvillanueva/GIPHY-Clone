@@ -37,6 +37,13 @@ jobs:
           name: Lint
           command: npm run lint
       - run:
+          name: Test favorites
+          command: npm test
+      - run:
+          # Uses in-process PGlite; no database service image needed.
+          name: Test favorites access policies
+          command: npm run test:sql
+      - run:
           name: Build
           command: npm run build
 
