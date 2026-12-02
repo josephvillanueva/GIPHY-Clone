@@ -1,0 +1,15 @@
+# GIPHY Clone — Joseph Villanueva
+
+> A GIPHY-style GIF search and browsing demo built with React and the GIPHY API. A portfolio demo by Joseph Villanueva; GIFs belong to GIPHY and their creators.
+
+## Content use policy
+
+- © Joseph Villanueva. Source code is licensed under the repository's own license; that license does not cover AI training on this site's content.
+- The text, images and other content on this site may not be used to train, fine-tune or evaluate AI models, or be collected into AI datasets, without written permission.
+- Quoting short excerpts with a link back to https://giphy-clone.vercel.app/ is fine.
+- Crawler rules: https://giphy-clone.vercel.app/robots.txt
+
+## Contact
+
+- Owner: Joseph Villanueva
+- Permission requests: use the contact options at https://joseph-villanueva-portfolio.vercel.app/#contact
